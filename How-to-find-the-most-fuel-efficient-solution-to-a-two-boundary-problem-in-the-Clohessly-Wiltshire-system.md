@@ -26,6 +26,8 @@ Define some initial conditions:
 
 `x0 = numpy.zeros(hd * 2)`
 
+`x0[0] = 1000.0`
+
 `xf = numpy.zeros(hd * 2)`
 
 `BC = utils.BoundaryConditions(nu0, nuf, x0, xf)`
@@ -33,3 +35,13 @@ Define some initial conditions:
 Define the features of the plots e.g. the Euclidean norm and the linear dynamics, analytically propagated as a function of the true anomaly:
 
 `plr = plotter.Plotter(dyn, BC, p=2, anomaly=True, linearized=True, analytical=True)`
+
+Choose the optimization approach e.g. indirect, then run and plot:
+
+`master = master.Master(indirect=True, p=2, plr=plr)`
+
+`master.solve()`
+
+`master.plot()`
+
+master.show()
