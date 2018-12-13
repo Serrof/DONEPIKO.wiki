@@ -1,7 +1,7 @@
 
 > SERRA, Romain, ARZELIER, Denis, BRÉHARD, Florent, et al. Fuel-optimal impulsive fixed-time trajectories in the linearized circular restricted 3-body-problem. In : IAF Astrodynamics Symposium in 69TH international astronautical congress. 2018. https://hal.archives-ouvertes.fr/hal-01830253
 
->     ARZELIER, Denis, BRÉHARD, Florent, DEAK, Norbert, et al. Linearized impulsive fixed-time fuel-optimal space rendezvous: A new numerical approach. IFAC-PapersOnLine, 2016, vol. 49, no 17, p. 373-378. https://hal.archives-ouvertes.fr/hal-01275427/
+> ARZELIER, Denis, BRÉHARD, Florent, DEAK, Norbert, et al. Linearized impulsive fixed-time fuel-optimal space rendezvous: A new numerical approach. IFAC-PapersOnLine, 2016, vol. 49, no 17, p. 373-378. https://hal.archives-ouvertes.fr/hal-01275427/
 
 > SERRA, Romain, ARZELIER, Denis, and RONDEPIERRE, Aude. Analytical solutions for impulsive elliptic out-of-plane rendezvous problem via primer vector theory. IEEE Transactions on Control Systems Technology, 2018, vol. 26, no 1, p. 207-221
 
