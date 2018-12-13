@@ -21,4 +21,15 @@ Create the appropriate dynamics, for instance for an Earth orbit with a period o
 Define some initial conditions:
 
 `nu0 = 0.5 * math.pi`
+
 `nuf = nu0 + 2.5 * math.pi`
+
+`x0 = numpy.zeros(hd * 2)`
+
+`xf = numpy.zeros(hd * 2)`
+
+`BC = utils.BoundaryConditions(nu0, nuf, x0, xf)`
+
+Define the features of the plots e.g. the Euclidean norm and the linear dynamics, analytically propagated as a function of the true anomaly:
+
+`plr = plotter.Plotter(dyn, BC, p=2, anomaly=True, linearized=True, analytical=True)`
