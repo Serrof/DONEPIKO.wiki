@@ -1,6 +1,7 @@
 Start with some imports:
 
 `import utils
+
 import random`
 
 `import numpy`
