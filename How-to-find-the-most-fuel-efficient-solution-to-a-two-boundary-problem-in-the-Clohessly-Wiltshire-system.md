@@ -30,6 +30,8 @@ Define some initial conditions:
 
 `xf = numpy.zeros(hd * 2)`
 
+Put them in the right structure:
+
 `BC = utils.BoundaryConditions(nu0, nuf, x0, xf)`
 
 Define the features of the plots e.g. the Euclidean norm and the linear dynamics, analytically propagated as a function of the true anomaly:
@@ -44,4 +46,4 @@ Choose the optimization approach e.g. indirect, then run and plot:
 
 `master.plot()`
 
-master.show()
+`master.show()`
