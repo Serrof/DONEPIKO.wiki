@@ -2,8 +2,6 @@ Start with some imports:
 
 `import utils`
 
-`import random`
-
 `import numpy`
 
 `import math`
@@ -24,11 +22,11 @@ Define some initial conditions:
 
 `nuf = nu0 + 2.5 * math.pi`
 
-`x0 = numpy.zeros(hd * 2)`
+`x0 = numpy.zeros(6)`
 
 `x0[0] = 1000.0`
 
-`xf = numpy.zeros(hd * 2)`
+`xf = numpy.zeros(6)`
 
 Put them in the right structure:
 
@@ -38,9 +36,9 @@ Define the features of the plots e.g. the Euclidean norm and the linear dynamics
 
 `plr = plotter.Plotter(dyn, BC, p=2, anomaly=True, linearized=True, analytical=True)`
 
-Choose the optimization approach e.g. indirect, then run and plot:
+Choose the optimization approach e.g. direct, then run and plot:
 
-`master = master.Master(indirect=True, p=2, plr=plr)`
+`master = master.Master(indirect=False, p=2, plr=plr)`
 
 `master.solve()`
 
