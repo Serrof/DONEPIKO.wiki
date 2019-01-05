@@ -16,7 +16,7 @@ Create the appropriate dynamics, for instance for an Earth orbit with a period o
 
 `dyn = dynamics_factory.CircularRestricted2BodyProblemEarthFromPeriod(period=7200.0)`
 
-Define some initial conditions:
+Define some initial and final conditions:
 
 `nu0 = 0.5 * math.pi`
 
