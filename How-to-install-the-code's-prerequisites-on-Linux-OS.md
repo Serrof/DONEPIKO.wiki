@@ -10,4 +10,4 @@ Execute the following with administrator's privileges:
 > sudo CVOPT_BUILD_GLPK=1 pip install cvxopt
 
 
-This is enough at least on Ubuntu 14.
+This is enough at least on Ubuntu 16.
