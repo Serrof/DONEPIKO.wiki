@@ -28,3 +28,6 @@ January 23, 2019: v1.1
  - added possibility to load configuration file on the go and fixed two recently introduced bugs: one with trajectories
  around circular out-of-plane L1, 2 or 3; and one with numerical indirect approach about possible index out of range in
 extraction of anomalies with unit norm for primer vector
+
+March 7, 2019: v1.2
+- a few formal changes to make the code compatible with Python 3
