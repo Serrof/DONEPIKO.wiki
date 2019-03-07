@@ -36,11 +36,13 @@ Define the features of the plots e.g. the Euclidean norm and the linear dynamics
 
 `plr = plotter.Plotter(dyn, BC, p=2, anomaly=True, linearized=True, analytical=True)`
 
-Choose the optimization approach e.g. direct, then run and plot:
+Choose the optimization approach e.g. direct, then launch the solver:
 
 `master = master.Master(indirect=False, p=2, plr=plr)`
 
 `master.solve()`
+
+Finally, visualize the solution:
 
 `master.plot()`
 
