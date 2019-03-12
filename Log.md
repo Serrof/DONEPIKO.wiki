@@ -31,3 +31,6 @@ extraction of anomalies with unit norm for primer vector
 
 March 7, 2019: v1.2
 - a few formal changes to make the code compatible with Python 3
+
+March 12, 2019: v1.2.1
+- integrators have been slightly refactored. In particular, there is now an abstract class for schemes with step-size control. A new option, namely the Runge-Kutta-Felhberg 4(5) algorithm, is the only current inheritor.
