@@ -17,7 +17,7 @@ Execute the following with administrator's privileges:
 
 > sudo python -m pip install scipy
 
-> sudo CVOPT_BUILD_GLPK=1 pip install cvxopt
+> sudo CVOPT_BUILD_GLPK=1 python -m pip install cvxopt
 
 
 This is enough at least on Ubuntu 16.
