@@ -37,3 +37,6 @@ March 12, 2019: v1.2.1
 
 March 19, 2019: v1.2.2
 - fixed a setter and removed some unnecessary uses of numpy.array and math.pow
+
+April 2, 2019: v1.2.3
+- fixed a bug with integration tolerance for more than one state variable and introduced back-ward integration 
