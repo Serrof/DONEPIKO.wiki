@@ -40,3 +40,9 @@ March 19, 2019: v1.2.2
 
 April 2, 2019: v1.2.3
 - fixed a bug with integration tolerance for more than one state variable and introduced back-ward integration 
+
+June 16, 2019: v1.2.4
+- removed unnecessary computations at initialization of Burlish-Stoer integrator and other minor changes
+
+June 22, 2019: v1.2.5
+- now using errors instead of simple prints
