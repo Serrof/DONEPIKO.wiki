@@ -48,4 +48,4 @@ June 22, 2019: v1.2.5
 - now using errors instead of simple prints
 
 July 7, 2019: v1.2.6
--code optimization, in particular using numpy
+- code optimization, in particular using numpy
