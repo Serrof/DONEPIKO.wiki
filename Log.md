@@ -49,3 +49,6 @@ June 22, 2019: v1.2.5
 
 July 7, 2019: v1.2.6
 - code optimization, in particular using numpy
+
+August 5, 2019: v1.2.7
+- bug fix with evaluation of out-of-plane dynamics and some code simplifications
