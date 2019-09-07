@@ -52,3 +52,6 @@ July 7, 2019: v1.2.6
 
 August 5, 2019: v1.2.7
 - bug fix with evaluation of out-of-plane dynamics and some code simplifications
+
+September 7, 2019: v1.2.8
+- faster integrators thanks to pre-computed quantities
