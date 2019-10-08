@@ -55,3 +55,6 @@ August 5, 2019: v1.2.7
 
 September 7, 2019: v1.2.8
 - faster integrators thanks to pre-computed quantities
+
+October 8, 2019: v1.3.0
+- tolerance for relative error now accepted by integrators with adaptive step-size
