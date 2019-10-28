@@ -58,3 +58,6 @@ September 7, 2019: v1.2.8
 
 October 8, 2019: v1.3.0
 - tolerance for relative error now accepted by integrators with adaptive step-size
+
+October 28, 2019: v1.4.0
+- introduced class methods, in particular for factories, hence some changes of calls
