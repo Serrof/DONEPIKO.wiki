@@ -61,3 +61,6 @@ October 8, 2019: v1.3.0
 
 October 28, 2019: v1.4.0
 - introduced class methods, in particular for factories, hence some changes of calls
+
+January 5, 2020: v1.4.1
+- changed the name and default value of a configuration parameter
