@@ -64,3 +64,6 @@ October 28, 2019: v1.4.0
 
 January 5, 2020: v1.4.1
 - changed the name and default value of a configuration parameter
+
+February 4, 2020: v1.4.2
+- replaced fabs with abs
