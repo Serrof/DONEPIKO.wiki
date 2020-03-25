@@ -67,3 +67,6 @@ January 5, 2020: v1.4.1
 
 February 4, 2020: v1.4.2
 - replaced fabs with abs
+
+March 25, 2020: v1.4.3
+- bunch of small code improvements
