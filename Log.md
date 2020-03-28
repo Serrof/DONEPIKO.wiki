@@ -70,3 +70,6 @@ February 4, 2020: v1.4.2
 
 March 25, 2020: v1.4.3
 - bunch of small code improvements
+
+March 28, 2020: v1.4.4
+- fix of new bug with an integrator (plus speed-up) and option now for all of them to not save the history of steps (better for memory, especially with vectorized integration)
