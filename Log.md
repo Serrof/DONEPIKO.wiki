@@ -73,3 +73,6 @@ March 25, 2020: v1.4.3
 
 March 28, 2020: v1.4.4
 - fix of new bug with an integrator (plus speed-up) and option now for all of them to not save the history of steps (better for memory, especially with vectorized integration)
+
+April 13, 2020: v1.4.5
+- improved use of built-in functions and now raising errors rather than returning them
