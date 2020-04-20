@@ -76,3 +76,6 @@ March 28, 2020: v1.4.4
 
 April 13, 2020: v1.4.5
 - improved use of built-in functions and now raising errors rather than returning them
+
+April 20, 2020: v1.4.6
+- improved doc-string and spacing
