@@ -6,6 +6,6 @@ TUTORIALS
 
 [How to find the most fuel-efficient solution to a two-boundary problem in the Clohessly-Wiltshire system](https://github.com/Serrof/DONEPIKO/wiki/How-to-find-the-most-fuel-efficient-solution-to-a-two-boundary-problem-in-the-Clohessly-Wiltshire-system)
 
-[LOG](https://github.com/Serrof/DONEPIKO/wiki/Changeog)
+[CHANGELOG](https://github.com/Serrof/DONEPIKO/wiki/Changelog)
 
 [BIBLIOGRAPHY](https://github.com/Serrof/DONEPIKO/wiki/Bibliography)
