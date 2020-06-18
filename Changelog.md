@@ -79,3 +79,6 @@ April 13, 2020: v1.4.5
 
 April 20, 2020: v1.4.6
 - improved doc-string and spacing
+
+June 18, 2020: v1.4.67
+- used better methods for system inversion and matrix multiplication
