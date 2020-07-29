@@ -84,4 +84,4 @@ June 18, 2020: v1.4.67
 - used better methods for system inversion and matrix multiplication
 
 July 29, 2020: v1.5
-- added more configuration parameters and allowed plots to be selected
+- added more configuration parameters, allowed plots to be selected and fixed a rare bug when merging in- and out-of-plane controls
